@@ -30,6 +30,7 @@ jobs:
           mkdir -p build
           python3 - <<'EOF'
           import html
+          import re
           import textwrap
 
           class BienvniKeba:
@@ -43,11 +44,9 @@ jobs:
                   self.mindset = (
                       "I am so curious and thirsty for knowledge. I am interested in technology "
                       "and science because they are the foundation.  "
-                      ""
-                     "I explore the intersection of physical engineering (general electricity, electronics, automation, smart grids) "
-                     "and digital engineering (software development, data science, artificial intelligence, and cybersecurity)  "
+                      "I explore the intersection of physical engineering (general electricity, electronics, automation, smart grids) "
+                      "and digital engineering (software development, data science, artificial intelligence, and cybersecurity)  "
                       "with the long-term ambition of building a multi-sector technology industry"
-                      
                   )
                   self.education = (
                       "I completed my primary and secondary education in 2025 with a state diploma. "
@@ -74,6 +73,14 @@ jobs:
                   )
                   return ambition, long_term_project
 
+          def wrap_after_period(text, width=82):
+              # Keep each sentence on a new line, then wrap long sentences if needed.
+              sentences = re.split(r'(?<=\.)\s+', text.strip())
+              lines = []
+              for sentence in sentences:
+                  lines.extend(textwrap.wrap(sentence, width=width) or [""])
+              return lines
+
           p = BienvniKeba()
           ambition, long_term = p.vision_and_goals()
 
@@ -83,19 +90,19 @@ jobs:
               "Bio: Programming, automation, cybersecurity, advanced tech & science.",
               "",
               "> mindset:",
-          ] + textwrap.wrap(p.mindset, width=82) + [
+          ] + wrap_after_period(p.mindset) + [
               "",
               "> education:",
-          ] + textwrap.wrap(p.education, width=82) + [
+          ] + wrap_after_period(p.education) + [
               "",
               "> current_activities():",
-          ] + textwrap.wrap(p.current_activities(), width=82) + [
+          ] + wrap_after_period(p.current_activities()) + [
               "",
               "> vision_and_goals() [ambition]:",
-          ] + textwrap.wrap(ambition, width=82) + [
+          ] + wrap_after_period(ambition) + [
               "",
               "> vision_and_goals() [long_term_project]:",
-          ] + textwrap.wrap(long_term, width=82)
+          ] + wrap_after_period(long_term)
 
           line_height = 20
           start_y = 68
