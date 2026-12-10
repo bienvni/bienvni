@@ -395,10 +395,12 @@
       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bienvni&theme=tokyonight"
       alt="Bienvni Top Languages"
     />
+  
     
   </a>
   <p align="center">
   <img src="https://streak-stats.demolab.com?user=bienvni&theme=tokyonight&hide_border=true" width="55%"/>
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bienvni&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
   
 </p>
