@@ -173,7 +173,7 @@
       <td align="center" width="64" height="64"><img src="https://www.google.com/s2/favicons?domain=powerbi.microsoft.com&sz=64" width="48" height="48" alt="Power BI" /></td>
       <td align="center" width="64" height="64"><img src="https://skillicons.dev/icons?i=matlab" width="48" height="48" alt="MATLAB / Simulink" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/kicad/314CB0" width="48" height="48" alt="KiCad" /></td>
-      <td align="center" width="64" height="64"></td>
+      <td align="center" width="64" height="64"> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" /><br/></td>
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/ros/22314E" width="48" height="48" alt="ROS" /></td>
     </tr>
   </table>
