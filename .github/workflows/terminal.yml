@@ -90,8 +90,7 @@ jobs:
           raw_lines = [
               "$ python3 profile_cli.py --inspect BienvniKeba",
               "[class BienvniKeba] :: Location: Kinshasa, DRC",
-              "Bio: Freelance Developer | Certified in Entrepreneurship | STEM, AI, cybersecurity, Programming, 
-                automation and advanced tech Enthusiast |"
+              "Bio: Freelance Developer|STEM, AI, cybersecurity, Programming,automation advanced tech Enthusiast |"
               "",
               "> mindset:",
           ] + wrap_after_period(p.mindset) + [
