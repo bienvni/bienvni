@@ -128,7 +128,7 @@
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /></td>
-      <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="48" height="48" alt="Kotlin" /></td>
+      <td align="center" width="64" height="64"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" height="42"/></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/django/092E20" width="48" height="48" alt="Django" /></td>
@@ -142,7 +142,8 @@
       <td align="center" width="64" height="64"><img src="https://skillicons.dev/icons?i=matlab" width="48" height="48" alt="MATLAB" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/godotengine/478CBF" width="48" height="48" alt="Godot" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="48" height="48" alt="Unity" /></td>
-      <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" width="48" height="48" alt="Unreal Engine" /></td>
+      <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/langchain.svg" alt="LangChain" height="42" />
+</p></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="48" height="48" alt="PyCharm" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git / GitHub" /></td>
@@ -171,7 +172,7 @@
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/firebase/FFCA28" width="48" height="48" alt="Firebase" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="SQL" /></td>
       <td align="center" width="64" height="64"><img src="https://www.google.com/s2/favicons?domain=powerbi.microsoft.com&sz=64" width="48" height="48" alt="Power BI" /></td>
-      <td align="center" width="64" height="64"><img src="https://skillicons.dev/icons?i=matlab" width="48" height="48" alt="MATLAB / Simulink" /></td>
+      <td align="center" width="64" height="64"><img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" width="48" height="50" /></td>
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/kicad/314CB0" width="48" height="48" alt="KiCad" /></td>
       <td align="center" width="64" height="64"> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" /><br/></td>
       <td align="center" width="64" height="64"><img src="https://cdn.simpleicons.org/ros/22314E" width="48" height="48" alt="ROS" /></td>
