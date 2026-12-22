@@ -24,7 +24,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=700&lines=Python+Developer+%7C+Offensive+Security;Red+Team+%7C+Pentesting+%7C+Data+Science;General+Electricity+%7C+Smart+Grids;Automation+%7C+Robotics+%7C+AI"
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=700&lines=Python+Developer+%7C+Data+Science;Red+Team+%7C+Pentesting+%7C+Offensive+Security;General+Electricity+%7C+Smart+Grids;Automation+%7C+Robotics+%7C+AI"
       alt="Typing SVG"
     />
   </a>
