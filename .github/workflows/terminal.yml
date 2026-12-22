@@ -52,6 +52,7 @@ jobs:
                       "I completed my primary and secondary education in 2025 with a state diploma. "
                       "In secondary school, I studied the technical option: general electricity, "
                       "and at the same time, I was learning computer programming."
+                      " and Certificate of Achievement in Entrepreneurship (2026)"
                   )
 
               def current_activities(self):
