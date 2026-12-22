@@ -36,7 +36,7 @@ jobs:
           class BienvniKeba:
               """
               Hi, I'm Bienvni Keba.
-              Passionate about programming, automation, cybersecurity, advanced technologies, and science.
+              Passionate about programming, automation, cybersecurity, advanced technologies, open-source and science.
               | Location: Kinshasa, DRC
               """
 
@@ -52,13 +52,15 @@ jobs:
                       "I completed my primary and secondary education in 2025 with a state diploma. "
                       "In secondary school, I studied the technical option: general electricity, "
                       "and at the same time, I was learning computer programming."
-                      " and Certificate of Achievement in Entrepreneurship (2026)"
+                      " and Certificate of Achievement in Entrepreneurship and Data Analytics, (2026)"
                   )
 
               def current_activities(self):
                   return (
+                      "Freelance Developer and Building Personal Projects"
                       "I'm doing some personal research to find out more. "
                       "To deepen my knowledge, I am taking several online courses in the fields of technology."
+                      " Open to work, collaborations, and open-source projects"
                   )
 
               def vision_and_goals(self):
@@ -88,7 +90,7 @@ jobs:
           raw_lines = [
               "$ python3 profile_cli.py --inspect BienvniKeba",
               "[class BienvniKeba] :: Location: Kinshasa, DRC",
-              "Bio: Programming, automation, cybersecurity, advanced tech & science.",
+              "Bio: Freelance Developer | Certified in Entrepreneurship | STEM, AI, cybersecurity, Programming, automation and advanced tech Enthusiast |"
               "",
               "> mindset:",
           ] + wrap_after_period(p.mindset) + [
