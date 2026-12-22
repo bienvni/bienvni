@@ -40,8 +40,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3776AB,100:6CF0FF&height=3&width=1000" alt="divider" />
 </p>
 
-
-<!--<div style="border: 2px solid #3776AB; border-radius: 10px; padding: 20px; background-color: rgba(55, 118, 171, 0.03);">-->
 <div style="border: 2px solid #3776AB; border-left: 8px solid #3776AB; border-right: 8px solid #3776AB; border-radius: 10px; padding: 25px; background-color: rgba(55, 118, 171, 0.03);">
 
 <h2 align="center">
@@ -77,35 +75,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3776AB,100:6CF0FF&height=3&width=1000" alt="divider" />
 </p>
 
-<!-- ========================================================= -->
-<!--    CERTIFICATES SECTION (TOTALEMENT MASQUÉ POUR L'INSTANT) -->
-<!-- ========================================================= -->
-<!--
-<div style="border: 2px solid #3776AB; border-radius: 10px; padding: 20px; background-color: rgba(55, 118, 171, 0.03);">
-<h2 align="center">Certificates & Achievements</h2>
-<div align="center">
-  <p><em>(Espace réservé pour MES futurs certificats...)</em></p>
-</div>
-</div>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3776AB,100:6CF0FF&height=3&width=1000" alt="divider" />
-</p>
--->
 
-<!-- ========================================================= -->
-<!--       PROJECTS SECTION (TOTALEMENT MASQUÉ POUR L'INSTANT)  -->
-<!-- ========================================================= -->
-<!--
-<div style="border: 2px solid #3776AB; border-radius: 10px; padding: 20px; background-color: rgba(55, 118, 171, 0.03);">
-<h2 align="center">Featured Projects & Work</h2>
-<div align="center">
-  <p><em>(Espace réservé pour mes futurs projets...)</em></p>
-</div>
-</div>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3776AB,100:6CF0FF&height=3&width=1000" alt="divider" />
-</p>
--->
 
 <!-- ========================================================= -->
 <!--                  SKILLS & TECHNOLOGIES                    -->
@@ -473,8 +443,11 @@
   <blockquote>
     <p><b>Name:</b> Bienvni Suamunu Zola<br>
      middle name: Keba</p>
-    <p><b>Based in:</b> Kinshasa, Democratic Republic of the Congo (DRC)</p><p>I love sports, especially football, I also play football and video games.</p>
-    <p><b>Current Status:</b> High School Graduate (General Electricity, 2025) &amp; Self-Taught Developer &amp; Cybersecurity Enthusiast</p>
+    <p><b>Based in:</b> Kinshasa, Democratic Republic of the Congo (DRC)</p><br>
+    <p>I love sports, especially football, I also play football and video games, anime, mangas, movies and more.</p>
+    <p><b>Current Status:</b> High School Graduate (General Electricity, 2025) 
+      &amp; I'm a freelance developer with a certificate in entrepreneurship <br>
+      and I'm super passionate about STEM, AI &amp; Cybersecurity </p>
     <br>
     <p><i>"Just as iron sharpens iron, Bienvni sharpens his skills."</i></p>
   </blockquote>
